@@ -1,0 +1,3 @@
+EQUIVALENT=true compared=200
+loaders=URLClassLoader vs FastModuleLoader
+identityDifferent=true

@@ -1,0 +1,18 @@
+# IDE
+.idea/
+*.iml
+
+# Сборка / артефакты
+out/
+build/
+dist/
+
+# Временные/генерируемые файлы
+results/test.jks
+results/signed.jar
+results/dep-test/
+results/index-cache/
+
+# Сгенерированный тестовый модуль (можно пересоздать ModuleGenerator)
+test-module/gen_classes/
+test-module/gen_src/

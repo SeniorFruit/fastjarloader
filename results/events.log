@@ -1,0 +1,10 @@
+[standard] URLClassLoader: parent-first, URL в родителе: 1
+[standard] Per-class read/define недоступны: URLClassLoader скрывает внутренние этапы
+[standard] Загружено классов: 200
+[fast] Индекс: 200 классов, 0 ресурсов, источник=disk
+[fast] Sequential prefetch: 0 классов за 0.0223 мс
+[fast] Загружено классов: 200, из индекса: 200, от родителя: 1
+[fast-par] Индекс: 200 классов, 0 ресурсов, источник=disk
+[fast-par] Sequential prefetch: 0 классов за 0.0428 мс
+[fast-par] Загружено классов: 200, из индекса: 200, от родителя: 1
+[fast-par] allocated_bytes измерен для потока UI: работа потоков пула не учтена
